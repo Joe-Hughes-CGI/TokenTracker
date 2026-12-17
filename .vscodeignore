@@ -1,0 +1,5 @@
+.vscode
+.gitignore
+quota.test.cjs
+package-lock.json
+*.vsix

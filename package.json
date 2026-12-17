@@ -1,0 +1,30 @@
+{
+  "name": "copilot-quota-status",
+  "displayName": "Copilot Quota Status",
+  "description": "Show your GitHub Copilot usage in the VS Code status bar.",
+  "version": "0.1.0",
+  "publisher": "local-tools",
+  "license": "UNLICENSED",
+  "private": true,
+  "engines": { "vscode": "^1.147.0", "node": "^20.19.0 || >=22.12.0" },
+  "extensionKind": ["ui"],
+  "main": "./extension.cjs",
+  "activationEvents": ["onStartupFinished"],
+  "contributes": {
+    "commands": [
+      { "command": "copilotQuotaStatus.refresh", "title": "Copilot Quota: Refresh Usage" }
+    ]
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "tsc --noEmit --strict --skipLibCheck --allowJs --checkJs --module node16 --target es2022 extension.cjs quota.cjs"
+  },
+  "dependencies": {
+    "@microsoft/copilot-sdk": "2.0.15"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/vscode": "1.146.0",
+    "typescript": "^5.9.3"
+  }
+}
